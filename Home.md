@@ -97,10 +97,10 @@ Compatibility with future minor releases within the v1.18 series is likely but n
 
 ## Support and Issues
 
-If you encounter any issues, have questions, or would like to provide feedback, please [**Insert your preferred contact method here, e.g., open an issue on this repository, contact the developer via [link/email address]**].
+If you encounter any issues, have questions, or would like to provide feedback, please [**Insert your preferred contact method here, e.g., open an issue on this repository via https://github.com/DPaulArchitect/osticket-enhanced-workflow-utilities.
 
 ## Contributing
 
-[**Optional: If you are open to contributions, add information about how others can contribute to the project.**]
+If you like this update and want more or have requests please to get in touch and make a donation. 
 
 Thank you for using the Enhanced Workflow Utilities for osTicket!
