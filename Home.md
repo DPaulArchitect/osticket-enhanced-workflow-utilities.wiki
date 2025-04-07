@@ -97,7 +97,7 @@ Compatibility with future minor releases within the v1.18 series is likely but n
 
 ## Support and Issues
 
-If you encounter any issues, have questions, or would like to provide feedback, please [**Insert your preferred contact method here, e.g., open an issue on this repository via https://github.com/DPaulArchitect/osticket-enhanced-workflow-utilities.
+If you encounter any issues, have questions, or would like to provide feedback, please open an issue on this repository via https://github.com/DPaulArchitect/osticket-enhanced-workflow-utilities.
 
 ## Contributing
 
